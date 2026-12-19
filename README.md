@@ -4,8 +4,6 @@
 <h1 align="center">👋 Hi, I'm Rashmiranjan Shaw</h1>
 
 
-
-
 <h3 align="center">
   🚀 Passionate Full-Stack Developer &nbsp;|&nbsp; 🎓 B.Tech Undergraduate &nbsp;|&nbsp; 🖥️ Tech Enthusiast
 </h3>
